@@ -35,14 +35,15 @@ Det kan også ha sammenheng med denne optiske illusjonen der 1 og 2 er like stor
 Jeg sendte kjapt en e-post til VG-journalistene og utvikleren som skrev sakene grafene kommer fra [[1](https://www.vg.no/spesial/2018/vergetall/)][[2](https://www.vg.no/spesial/2018/voldtektstall/)]. Jeg synes ellers det var gode artikler som tok opp viktige temaer
 
 Noen svar:
-
-> Begge disse grafene er varianter av «dot plot». Det finnes ingen optiske illusjoner i dot plots. De brukes for å gjengi eksakte verdier.
-> [..snip]
-> Vi bør kanskje være obs på at det ikke er så lett å lese slike grafikker og at de kan misforstås, men feil er de iallfall ikke.
+> Det fargelagte ser ikke større ut enn det er. Det ser ut nøyaktig like stort som det er.
 
 > Nei, jeg mener ikke at de ligger en optisk illusjon a la ditt eksempel her. Stor forskjell på et strengt grid av kvadrater og kurver med forskjellig senter.
 
-> Det fargelagte ser ikke større ut enn det er. Det ser ut nøyaktig like stort som det er.
+> Begge disse grafene er varianter av «dot plot». Det finnes ingen optiske illusjoner i dot plots. De brukes for å gjengi eksakte verdier.
+> [..snip..] 
+> Vi bør kanskje være obs på at det ikke er så lett å lese slike grafikker og at de kan misforstås, men feil er de iallfall ikke.
+
+
  
 # Konklusjon
  
