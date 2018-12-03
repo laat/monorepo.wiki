@@ -51,4 +51,4 @@ Noen svar:
 ### …
 <sup> … Jeg kan ta selvkritikk på å sende dem en lenke til kapittel 6 i boka [How to lie with statistics](https://en.wikipedia.org/wiki/How_to_Lie_with_Statistics) …</sub> 
 
-<sup>Vi snakket kanskje forbi hverandre fordi "optisk illusjon" i statistikk sammenheng kan bety at grafen ikke er vitenskapelig korrekt. Hvilket den faktisk er.</sup>
+<sup>Vi snakket kanskje forbi hverandre fordi "optisk illusjon" i statistikk-sammenheng kan bety at grafen ikke er vitenskapelig korrekt. Hvilket den faktisk er.</sup>
