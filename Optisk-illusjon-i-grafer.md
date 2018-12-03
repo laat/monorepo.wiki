@@ -46,3 +46,5 @@ Noen svar:
 > Det fargelagte ser ikke større ut enn det er. Det ser ut nøyaktig like stort som det er.
  
 ## Konklusjon: Da er vi enige om å være uenige
+
+<sup> … Jeg kan ta selvkritikk på å sende dem en lenke til kapittel 6 i boka [How to lie with statistics](https://en.wikipedia.org/wiki/How_to_Lie_with_Statistics) …</sub> 
